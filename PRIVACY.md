@@ -22,4 +22,4 @@ Reddit API calls are governed by Reddit's terms and privacy policy. Codex proces
 
 ## Contact
 
-Open a privacy issue at <https://github.com/mihirkavi/reddit-agent/issues> without including credentials, private messages, or personal data.
+Open a privacy issue at <https://github.com/mihirkavi/RedditPlugin/issues> without including credentials, private messages, or personal data.

@@ -74,13 +74,13 @@ Use $reddit-agent to review my moderation queue and suggest actions without taki
 ## Install
 
 ```sh
-codex plugin marketplace add mihirkavi/reddit-agent
+codex plugin marketplace add mihirkavi/RedditPlugin
 codex plugin add threadscout-for-reddit@threadscout-marketplace
 ```
 
 Start a new Codex task afterwards so the skill loads. Public research needs no credentials. The account connector needs **Node.js 20+** and has no npm dependencies.
 
-To install from a local clone, replace `mihirkavi/reddit-agent` with the path to your clone. To validate a change:
+To install from a local clone, replace `mihirkavi/RedditPlugin` with the path to your clone. To validate a change:
 
 ```sh
 python3 scripts/check.py

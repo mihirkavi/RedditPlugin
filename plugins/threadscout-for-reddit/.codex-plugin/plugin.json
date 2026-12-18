@@ -6,8 +6,8 @@
     "name": "Mihir",
     "url": "https://github.com/mihirkavi"
   },
-  "repository": "https://github.com/mihirkavi/reddit-agent",
-  "homepage": "https://github.com/mihirkavi/reddit-agent",
+  "repository": "https://github.com/mihirkavi/RedditPlugin",
+  "homepage": "https://github.com/mihirkavi/RedditPlugin",
   "license": "MIT",
   "keywords": [
     "reddit",
@@ -30,8 +30,8 @@
       "Writing",
       "Account actions"
     ],
-    "websiteURL": "https://github.com/mihirkavi/reddit-agent",
-    "privacyPolicyURL": "https://github.com/mihirkavi/reddit-agent/blob/main/PRIVACY.md",
+    "websiteURL": "https://github.com/mihirkavi/RedditPlugin",
+    "privacyPolicyURL": "https://github.com/mihirkavi/RedditPlugin/blob/main/PRIVACY.md",
     "defaultPrompt": [
       "Find recent Reddit discussions about this topic.",
       "Summarize how Reddit communities view this issue.",
